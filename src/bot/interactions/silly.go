@@ -7,7 +7,7 @@ import (
 	"github.com/bwmarrin/discordgo"
 )
 
-var evil bool = true
+var evil bool = false
 
 var evilJokes = []string{
 	"I sort fries by length before eating them.",

@@ -4,6 +4,8 @@ import (
 	"fmt"
 	"os"
 
+	_ "github.com/joho/godotenv/autoload"
+
 	"github.com/shuban-789/bjorn/src/bot"
 )
 
