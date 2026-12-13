@@ -1,85 +1,96 @@
+1622*!*Team Spyder
+3650*!*Limited Liability
+3848*!*Shockwave
+4216*!*Rise of Hephaestus
 4262*!*Ridgebots
+5131*!*Pointers
 6016*!*Ironwolves
+6226*!*Bambusa
 6565*!*Mechanical Meatloaf
+7159*!*Robo Ravens
+7609*!*Lions
+8097*!*Botcats
+8380*!*UC Robotics
+9049*!*RoboPuffs
 9164*!*Zorrobots
 9266*!*Pyrobots
 9892*!*EngiNERDs
+10793*!*Voltrons
+10809*!*Crow Force
+11212*!*The Clueless
+11285*!*PATENT PENDING
+12499*!*Gear Up
+12778*!*Tech Empire
 13084*!*Robot Raiders
 13089*!*E T Brigade
-19743*!*Definitely Human
-22567*!*Xbots
-23676*!*Bumble Bee
+14338*!*CAOS Robotics (Chaos)
+14535*!*Alpacas
+14968*!*Matador Mechanics
+15097*!*Python
+16192*!*Destroyer Class
+18142*!*Fusion
+18365*!*RoboNoodles
+20422*!*Team Spyder Too
+22105*!*Runtime Terror
+22321*!*Holy Calves
+22529*!*RoboGOATs
+22567*!*xBots
+23280*!*C.A.R.T
+23676*!*Bumblebee
 23696*!*Kinematic Flying Chickens
+23997*!*Catalysts
+24029*!*CocoNuts & Bolts
 24041*!*Solid State
 24111*!*Coyote CODEX
-26013*!*Bengal Bots
-26471*!*Steady State
-31139*!*Safety Hazard
-31622*!*Rayolution
-32005*!*State Machine
-32007*!*State Space
-33418*!*State Pattern
-34028*!*Monarch BOTTERlies
-3650*!*Limited Liability
-3848*!*Shockwave
-7159*!*Robo Ravens
-8606*!*RSF Intergalactic Dragons
-10793*!*Voltrons
-11285*!*PATENT PENDING
-14338*!*CAOS Robotics (Chaos)
-14968*!*Matador Mechanics
-20355*!*Keep It Simple 2
-22105*!*Runtime Terror
-23673*!*Mech-A-Mind
 24142*!*Steel Vengeance
+24218*!*BurritoBot
+24312*!*Engineering Gear Giants
 24664*!*RoBusted
 24730*!*Rust-eze Robotics
+26013*!*Bengal Bots
 26235*!*RoboGenesis
-28644*!*Colt- Robotics
-30622*!*Rebel Dolphins
-31222*!*Quantum Robotics
-31742*!*Super Mega
-31800*!*Team_FTC_SDFriends
-32689*!*MTM
-1622*!*Team Spyder
-5131*!*Pointers
-7609*!*Lions
-8097*!*Botcats
-11212*!*The Clueless
-12499*!*Gear Up
-15097*!*Python
-20422*!*Team Spyder Too
-22529*!*RoboGOATs
-23280*!*C.A.R.T
-23997*!*Catalysts
-24218*!*BurritoBots
+26471*!*Steady State
 26637*!*Circuit Crawlers
-26852*!*Team Hope
+26852*!*Team Spyder 3
 26982*!*Sentinel
-30556*!*Raise the Bar Robotics
-32122*!*SpyderX
-32158*!*Thousand Screws Aloose
-32210*!*INWS Engineers
-32420*!*Hot Pink Hypothesis
-32627*!*Iron Assassins
-32811*!*Pineapple Power
-4216*!*Rise of Hephaestus
-5015*!*Buffalo Wings
-6226*!*Bambusa
-8380*!*UC Robotics
-9049*!*RoboPuffs
-10809*!*Crow Force
-12778*!*Tech Empire
-14535*!*Alpacas
-18142*!*Fusion
-18263*!*HIGH VOLTAGE
-18365*!*Dapper RoboNoodles
-23321*!*Holy Calves
-24029*!*CocoNuts & Bolts
-24312*!*Engineering Gear Giants
-27600*!*Robot Revolution
 27602*!*Apex Dynamics
+28644*!*Colt- Robotics
+30556*!*T3rm!n@tor
+30622*!*Rebel Dolphins
+31139*!*Safety Hazard
+31222*!*Quantum Robotics
 31420*!*Turtles In a Box
-31973*!*International Robotics Squad (IRS)
-32159*!*Flight Risk
+31622*!*Rayvolution
+31742*!*SuperNova
+31800*!*Control Alt Defeat
+32005*!*State Machine
+32007*!*State Space
+32122*!*SpyderX
+32158*!*RAM
+32159*!*Interstellar 42
+32210*!*The Builders' Dilemma
+32420*!*Hot Pink Hypothesis
 32482*!*Tungsten Titans
+32689*!*MTM
+33418*!*State Pattern
+34263*!*Undefined
+35711*!*Voltage Vipers
+36009*!*Otter Bots
+36074*!*R!SE H!GH
+36384*!*TerraTechs
+36776*!*Rover
+37044*!*V1DA Shark Bytes
+37161*!*MEBO
+37416*!*SkyFall
+37418*!*Filament Force One
+37488*!*Superconducktors
+37662*!*H.A.M.
+38136*!*Beach_Bots
+38217*!*Spectrix
+38390*!*Loose Screws
+38710*!*Lady Colts
+39038*!*BishBots-Gone-Rogue
+39053*!*Bishbots Assemble
+39054*!*HiveMind BishBotics
+39056*!*Bishbots Reborn
+39092*!*Cookie Coders
